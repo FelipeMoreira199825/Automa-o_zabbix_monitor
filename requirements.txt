@@ -1,0 +1,4 @@
+pyzabbix
+requests
+python-dotenv
+openpyxl

@@ -1,0 +1,5 @@
+Seg.env
+eventos_enviados.txt
+__pycache__/
+*.pyc
+*.log
