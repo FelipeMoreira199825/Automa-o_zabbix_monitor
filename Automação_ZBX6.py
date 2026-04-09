@@ -44,7 +44,8 @@ INTERVALO_VERIFICACAO = 3* 30
 ARQUIVO_EVENTOS       = "eventos_enviados.txt"
 ARQUIVO_HOSTS_DIA     = "hosts_notificados.txt" 
 MAPA_SEVERIDADE = {3: "Average", 4: "High", 5: "Disaster"}
-GRUPOS_MONITORADOS = ["Chesf", "Furnas", "Eletrosul", "Eletronorte", "Eletrobras"]
+#N NOMES MODIFICADOS POR QUESTAO DE PRIVACIDADE.
+GRUPOS_MONITORADOS = ["Ches", "Fur", "Eles", "Elenorte", "Elebras"]
 
 #===============================
 # FUNCOES DE PERSISTÊNCIA 
@@ -259,8 +260,3 @@ if __name__ == "__main__":
 
 
 
-
-        #  Inserir intermitência (mesmo host com o mesmo incidente
-        # inserir formatação markdown para melhorar a visualização no Teams - ✅
-        # Todo insidente que for detectado, e sendo desastre, enviar uma mensagem de alerta para o Teams, independente do tempo do incidente. - ✅
-        
